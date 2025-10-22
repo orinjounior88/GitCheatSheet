@@ -6,3 +6,9 @@
 1. `git add filename` - stages a file in my git repo
 1. `git add -A` - stages ALL the changed files in my git repo
 1. `git status` - check the status of my git repository
+1. `git commit -m "message"` - commits my changes with a message
+1. `git branch` - list my git branches
+1. `git log` - shows a log of all my commits
+1. `git log --oneline` - show an abreviated log of all my commits
+1. `git switch -c branchName hash` - switch to a new brach called brancName with hash "hash"
+1. `git switch brancName` - switch to an exisiting branch
